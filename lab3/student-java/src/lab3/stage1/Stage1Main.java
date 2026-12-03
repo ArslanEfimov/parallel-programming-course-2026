@@ -152,7 +152,7 @@ public final class Stage1Main {
         }
     }
 
-    private static void benchmark(RouteSearch searcher, String implementation, int threshold, int threads, SearchRequest request, int limit,
+    private static void benchmark(RouteSearch searcher, String implementation, int threads, int threshold, SearchRequest request, int limit,
                                   int warmup, int runs, int processors) {
         for (int i = 0; i < warmup; i++) {
             request.search(searcher, limit);
