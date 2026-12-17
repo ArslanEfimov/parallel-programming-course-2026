@@ -63,6 +63,6 @@ public final class VirtualThreadAggregator extends AbstractAggregator{
 
     @Override
     public void close() throws Exception {
-        super.close();
+        executor.close();
     }
 }
